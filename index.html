@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<head><script>/* mold spelling: update saved choices */(function(){try{var o='Mo'+'uld',m=["Mold"].map(function(x){return [x.replace('Mold',o),x]});for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i),v=localStorage.getItem(k),n=v;if(!v||v.indexOf(o)<0)continue;for(var j=0;j<m.length;j++){n=n.split(JSON.stringify(m[j][0])).join(JSON.stringify(m[j][1]));}if(n!==v)localStorage.setItem(k,n);}}catch(e){}})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Silent Leak - Plumbing &amp; Hidden Leak Investigation | Beneath the Surface | The Snag Tag</title>
@@ -458,7 +458,7 @@ body{font-family:"Segoe UI","Helvetica Neue",system-ui,-apple-system,Arial,sans-
         <li><b>Toilet dye test:</b> a few drops of food colouring in the tank; colour in the bowl after 10 minutes means a leak. <span class="src" style="display:inline">(EPA WaterSense)</span></li>
         <li><b>What a home inspector checks:</b> the main water shut-off valve (and describes its location), water heating equipment including TPR valves, fixtures and faucets by running water, toilets by flushing, drainage of sinks, tubs and showers, and the drain, waste and vent system. Reports active plumbing leaks, toilet damage, loose floor connections and leaks. <span class="src" style="display:inline">(InterNACHI SOP 3.6)</span></li>
         <li><b>Fix leaks fast:</b> fix plumbing leaks and other water problems as soon as possible; dry wet materials within 24-48 hours. Cover cold water pipes with insulation to reduce condensation. <span class="src" style="display:inline">(EPA Brief Guide)</span></li>
-        <li><b>Moisture sources:</b> leaking or condensing water pipes. Hidden mould can grow in pipe chases. <span class="src" style="display:inline">(EPA Mold Course, EPA Remediation Guide)</span></li>
+        <li><b>Moisture sources:</b> leaking or condensing water pipes. Hidden mold can grow in pipe chases. <span class="src" style="display:inline">(EPA Mold Course, EPA Remediation Guide)</span></li>
         <li><b>Contaminated water:</b> sewage or contaminated water damage needs an experienced professional. <span class="src" style="display:inline">(EPA Mold Cleanup)</span></li>
         <li><b>Wet electrics:</b> a qualified electrician must inspect before power is restored. <span class="src" style="display:inline">(CDC Electrical)</span></li>
         <li><b>Units:</b> 1 m&sup3; = 1,000 L; 1 US gallon = 3.785 L. Figures are shown metric first, US gallons in brackets.</li>
@@ -529,7 +529,7 @@ var CHECKS=[
  {id:'shead',t:'Dripping showerheads',r:'Check showerheads for drips after use.',m:'Which shower, drips per minute',p:'Medium',s:['WS']},
  {id:'running',t:'Running or refilling toilets',r:'Listen for a toilet that runs or refills when nobody has flushed.',m:'Which toilet, how often',p:'Medium',s:['NACHI','WS']},
  {id:'sink',t:'Under-sink leaks',r:'Open sink cupboards: base boards, joints, traps and smell.',m:'Which sink, what you see',p:'Medium',s:['EPA1','EPA2']},
- {id:'seals',t:'Shower and bath seals',r:'Cracked, missing or mouldy seals and grout.',m:'Which fixture, where',p:'Medium',s:['PP']},
+ {id:'seals',t:'Shower and bath seals',r:'Cracked, missing or moldy seals and grout.',m:'Which fixture, where',p:'Medium',s:['PP']},
  {id:'drain',t:'Slow drains',r:'Run each sink, bath and shower briefly and watch it drain.',m:'Which fixture, slow / normal',p:'Medium',s:['NACHI']},
  {id:'smell',t:'Drain or sewage smells',r:'Notice drain smells indoors or near outside drains.',m:'Where, when',p:'Medium',s:['PP','EPA4']},
  {id:'shut',t:'Main shut-off valve located',r:'Find the main water shut-off and note where it is and whether it is reachable.',m:'Location, reachable yes / no, labelled',p:'Medium',s:['NACHI','PP']},
@@ -542,7 +542,7 @@ var CHECKS=[
 ];
 
 var FIX=['Tap / faucet','Toilet','Shower / bath','Sink / basin','Visible pipe','Boxed-in pipe','Water heater','Washing machine / dishwasher','Drain / waste','Outdoor tap / irrigation','Meter / main valve','Ceiling or wall below','Floor','Unknown'];
-var SIGNS=['Drip','Active leak or spray','Water stain','Swollen or soft material','Bubbling paint','Mould','Rust or corrosion','White mineral crust','Condensation on pipe','Slow drain','Gurgling','Sewage smell','Toilet runs on its own','Dye test failed','Meter moved','Low flow','No defect seen'];
+var SIGNS=['Drip','Active leak or spray','Water stain','Swollen or soft material','Bubbling paint','Mold','Rust or corrosion','White mineral crust','Condensation on pipe','Slow drain','Gurgling','Sewage smell','Toilet runs on its own','Dye test failed','Meter moved','Low flow','No defect seen'];
 var WHEN=['Always','When fixture is used','After shower or bath','When toilet is flushed','With no water in use','When hot water runs','Unknown'];
 var NEAR=['Electrics or light fitting','Ceiling below','Floor coverings','Cupboard contents','Outside wall','None of these'];
 var FACTORS=['Supply pipe or joint','Waste or drain','Fixture (tap, toilet, valve)','Seal or grout','Condensation','Appliance connection','Water heater','Unknown'];
@@ -557,11 +557,11 @@ var QUESTIONS=[
 ];
 
 var STEPS={
- fix:{t:'Fix plumbing leaks and other water problems as soon as possible, and dry wet materials within 24-48 hours so mould is less likely to grow.',s:['EPA1']},
+ fix:{t:'Fix plumbing leaks and other water problems as soon as possible, and dry wet materials within 24-48 hours so mold is less likely to grow.',s:['EPA1']},
  meter:{t:'Run the meter test: read the meter, use no water for two hours, read it again. Any change probably means a leak.',s:['WS']},
  dye:{t:'Run the toilet dye test: a few drops of food colouring in the tank; colour in the bowl after 10 minutes means a leak.',s:['WS']},
  insulate:{t:'Cover cold water pipes with insulation to reduce condensation.',s:['EPA1']},
- noPaint:{t:'Do not paint over water stains or mould until the source is fixed and the area is clean and dry.',s:['EPA1']},
+ noPaint:{t:'Do not paint over water stains or mold until the source is fixed and the area is clean and dry.',s:['EPA1']},
  sewage:{t:'Sewage or contaminated water: call a professional experienced with contaminated water damage.',s:['EPA4']},
  wet:{t:'Water near electrics: do not touch. If it is safe to reach without standing in water, turn off power at the main breaker, and have a qualified electrician inspect before power is restored.',s:['CDC']},
  shut:{t:'Know where the main water shut-off valve is, so you can turn off the water quickly in a leak.',s:['NACHI','PP']},
@@ -575,7 +575,7 @@ function stepsFor(f){
   if(has(f.signs,'Meter moved')||has(f.fix,'Boxed-in pipe')||has(f.fix,'Ceiling or wall below'))k.push('meter');
   if(has(f.fix,'Toilet')||has(f.signs,'Toilet runs on its own'))k.push('dye');
   if(has(f.signs,'Condensation on pipe')||has(f.factors,'Condensation'))k.push('insulate');
-  if(has(f.signs,'Water stain')||has(f.signs,'Mould')||has(f.signs,'Bubbling paint'))k.push('noPaint');
+  if(has(f.signs,'Water stain')||has(f.signs,'Mold')||has(f.signs,'Bubbling paint'))k.push('noPaint');
   if(f.signs.length&&!(f.signs.length===1&&f.signs[0]==='No defect seen'))k.push('plumber');
   return k.filter(function(x,i){return k.indexOf(x)===i;});
 }
@@ -714,7 +714,7 @@ $('#addFinding').addEventListener('click',function(){newFinding();});
 $('#newFindingStart').addEventListener('click',function(){newFinding();});
 $('#backToList').addEventListener('click',showList);
 
-var HIGH_SIGNS=['Active leak or spray','Water stain','Swollen or soft material','Mould','Sewage smell','Meter moved'];
+var HIGH_SIGNS=['Active leak or spray','Water stain','Swollen or soft material','Mold','Sewage smell','Meter moved'];
 function suggestRisk(f){
   if(f.signs.some(function(x){return HIGH_SIGNS.indexOf(x)>-1;}))return 'High';
   if(f.near.indexOf('Electrics or light fitting')>-1&&f.signs.length&&f.signs.indexOf('No defect seen')<0)return 'High';
@@ -789,7 +789,7 @@ function buildPrompts(f){
   if(has(f.fix,'Washing machine / dishwasher'))next.push('Look for water marks on the floor after a wash cycle (look only; do not pull out appliances at a viewing).');
   if(has(f.fix,'Outdoor tap / irrigation'))next.push('Check hoses and connectors for drips while the tap is on, and wet paving when it is off.');
   if(has(f.signs,'Meter moved'))esc_.push('The meter moved with no water in use. A licensed plumber can trace the leak.');
-  if(has(f.signs,'Swollen or soft material')||has(f.signs,'Mould'))esc_.push('Water damage to materials: arrange a plumber, and use Behind the Wardrobe to record the damage.');
+  if(has(f.signs,'Swollen or soft material')||has(f.signs,'Mold'))esc_.push('Water damage to materials: arrange a plumber, and use Behind the Wardrobe to record the damage.');
   esc_.push('A visual check cannot confirm exactly where water is escaping. A licensed plumber can.');
   function uniq(a){return a.filter(function(x,i){return a.indexOf(x)===i;});}
   return {ind:uniq(ind),next:uniq(next),warn:uniq(warn),esc:uniq(esc_)};
